@@ -1,13 +1,261 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Portfolio - Gustavo Lima </title>
+    <meta name="description" content="Portfólio de Gustavo Lima, desenvolvedor e professor de tecnologia.">
+
+    <title>Gustavo Lima | Desenvolvedor</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
-    <h1>Gustavo.dev</h1>
-    <h2>sobre mim</h2>
-    <p> Sou professor </p>
+
+    <!-- MENU DE NAVEGAÇÃO -->
+
+    <header>
+        <nav class="container">
+
+            <a class="logo" href="#inicio">GL<span>.</span></a>
+
+            <button id="menu" aria-expanded="false" aria-controls="links" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <div id="links">
+                <a href="#sobre">Sobre</a>
+                <a href="#habilidades">Tecnologias</a>
+                <a href="#experiencia">Experiência</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- APRESENTAÇÃO -->
+
+        <section class="hero" id="inicio">
+
+            <div>
+                <p class="eyebrow">DESENVOLVIMENTO & EDUCAÇÃO</p>
+
+                <h1>Gustavo <span>Lima.</span></h1>
+
+                <h2>Desenvolvedor e professor de tecnologia</h2>
+
+                <p>
+                    Transformo conhecimento em prática por meio da
+                    programação e do ensino. Busco oportunidades
+                    para contribuir com projetos de desenvolvimento
+                    de software.
+                </p>
+
+                <div class="actions">
+
+                    <a class="button" href="#projetos">
+                        Conheça meus projetos ↗
+                    </a>
+
+                    <a class="button secondary"
+                        href="https://www.linkedin.com/in/rlgustavo/">
+                        LinkedIn ↗
+                    </a>
+
+                </div>
+            </div>
+
+            <div class="terminal">
+
+                <div class="dots">● ● ●</div>
+
+                <pre><code><span>// Meu perfil profissional</span>
+
+const desenvolvedor = {
+    nome: "Gustavo Lima",
+    tecnologias: [
+        "Java",
+        "HTML",
+        "CSS",
+        "JavaScript"
+    ],
+    atuacao: "Tecnologia e ensino"
+};</code></pre>
+
+            </div>
+
+        </section>
+
+        <!-- SOBRE MIM -->
+
+        <section id="sobre">
+
+            <p class="eyebrow">01 / PERFIL</p>
+
+            <h2>Sobre mim</h2>
+
+            <p class="lead">
+                Sou desenvolvedor e professor de tecnologia,
+                com conhecimentos em Java e desenvolvimento web.
+
+                Minha atuação na educação complementa meu perfil
+                técnico com comunicação, organização e resolução
+                de problemas.
+            </p>
+
+        </section>
+
+        <!-- TECNOLOGIAS -->
+
+        <section id="habilidades">
+
+            <p class="eyebrow">02 / STACK</p>
+
+            <h2>Conhecimentos técnicos</h2>
+
+            <div class="grid skills">
+
+                <article>
+                    <b>Java</b>
+                    <p>Programação</p>
+                </article>
+
+                <article>
+                    <b>HTML</b>
+                    <p>Estrutura web</p>
+                </article>
+
+                <article>
+                    <b>CSS</b>
+                    <p>Estilização e layout</p>
+                </article>
+
+                <article>
+                    <b>JavaScript</b>
+                    <p>Interatividade web</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIÊNCIA PROFISSIONAL -->
+
+        <section id="experiencia">
+
+            <p class="eyebrow">03 / TRAJETÓRIA</p>
+
+            <h2>Experiência profissional</h2>
+
+            <div class="grid">
+
+                <article>
+
+                    <small>ATUAÇÃO ATUAL</small>
+
+                    <h3>Professor de tecnologia</h3>
+
+                    <p>Avança Tech · CEU Carrão</p>
+
+                    <p>Aulas às segundas e sextas-feiras.</p>
+
+                </article>
+
+                <article>
+
+                    <small>ATUAÇÃO ATUAL</small>
+
+                    <h3>Professor particular</h3>
+
+                    <p>Aulas particulares aos sábados.</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- PROJETOS DO GITHUB -->
+
+        <section id="projetos">
+
+            <p class="eyebrow">04 / PORTFÓLIO</p>
+
+            <h2>Projetos no GitHub</h2>
+
+            <p>
+                Explore meus repositórios públicos e códigos-fonte.
+            </p>
+
+            <div id="repos" class="grid" aria-live="polite">
+
+                <p>Carregando projetos...</p>
+
+            </div>
+
+            <a class="button secondary"
+                href="https://github.com/geladodev1?tab=repositories">
+
+                Ver todos os repositórios ↗
+
+            </a>
+
+        </section>
+
+        <!-- CONTATO -->
+
+        <section id="contato">
+
+            <p class="eyebrow">05 / CONEXÕES</p>
+
+            <h2>Vamos conversar?</h2>
+
+            <p>
+                Entre em contato para oportunidades profissionais
+                e projetos.
+            </p>
+
+            <div class="actions">
+
+                <a class="button"
+                    href="https://www.linkedin.com/in/rlgustavo/">
+                    LinkedIn ↗
+                </a>
+
+                <a class="button secondary"
+                    href="https://github.com/geladodev1">
+                    GitHub ↗
+                </a>
+
+                <a class="button secondary"
+                    href="https://instagram.com/profgulima">
+                    Instagram ↗
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer class="container">
+
+        <p>Gustavo Lima · Portfólio profissional</p>
+
+        <button id="print">
+            Imprimir currículo / PDF
+        </button>
+
+    </footer>
+
 </body>
+
 </html>
